@@ -42,7 +42,7 @@
     "@near-wallet-selector/wallet-connect": "^3.0.2",
     "assets": "^3.0.1",
     "big.js": "^6.1.1",
-    "bootstrap": "^5.1.3",
+    "bootstrap": "^5.3.8",
     "env-cmd": "^10.1.0",
     "near-api-js": "^0.44.2",
     "prop-types": "^15.7.2",
